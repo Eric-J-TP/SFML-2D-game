@@ -147,10 +147,18 @@
   <ItemGroup>
     <ClCompile Include="2D attack game.cpp" />
     <ClCompile Include="src\Core\Game.cpp" />
+    <ClCompile Include="src\Entities\Character.cpp" />
+    <ClCompile Include="src\Entities\Enemy.cpp" />
+    <ClCompile Include="src\Entities\Entity.cpp" />
+    <ClCompile Include="src\Entities\Player.cpp" />
     <ClCompile Include="src\World\Map.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\Core\Game.h" />
+    <ClInclude Include="include\Entities\Character.h" />
+    <ClInclude Include="include\Entities\Enemy.h" />
+    <ClInclude Include="include\Entities\Entity.h" />
+    <ClInclude Include="include\Entities\Player.h" />
     <ClInclude Include="include\World\Map.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
