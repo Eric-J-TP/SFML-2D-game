@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "2D attack game\\x64\\Debug\\Game.cpp.obj.dt.obj",
+            "outputs": [
+                "2D attack game\\x64\\Debug\\Game.cpp.obj.dt.module.json",
+                "2D attack game\\x64\\Debug\\Game.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

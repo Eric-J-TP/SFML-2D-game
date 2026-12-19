@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "2D attack game\\x64\\Debug\\Map.h.obj.dt.obj",
+            "outputs": [
+                "2D attack game\\x64\\Debug\\Map.h.obj.dt.module.json",
+                "2D attack game\\x64\\Debug\\Map.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
