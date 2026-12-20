@@ -1,14 +1,14 @@
 #pragma once
 #include "Entity.h"
 
-class Charecter : public Entity
+class Character : public Entity
 {
 protected:
 	float hp = 100;
 	float maxHp = 100;
 
-	float movmentSpeed = 200.f;
-	float jumpforce = 400.f;
+	float movementSpeed = 200.f;
+	float jumpForce = 400.f;
 	float gravity = 10000.f;
 
 	sf::Vector2f velocity;

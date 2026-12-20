@@ -1,6 +1,6 @@
 #include "../../include/Entities/Character.h"
 
-void Charecter::takeDamage(float damage)
+void Character::takeDamage(float damage)
 {
 	if (!isAlive)
 		return;
@@ -13,11 +13,11 @@ void Charecter::takeDamage(float damage)
 		isAlive = false;
 	}
 }
-float Charecter::getHP() const
+float Character::getHP() const
 {
 	return hp;
 }
-bool Charecter::isDead() const
+bool Character::isDead() const
 {
 	return !isAlive;
 }

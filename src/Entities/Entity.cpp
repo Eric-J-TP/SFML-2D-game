@@ -1,6 +1,6 @@
 #include "../../include/Entities/Entity.h"
 
-sf::Vector2f Entity::getPostion() const
+sf::Vector2f Entity::getPosition() const
 {
 	return position;
 }

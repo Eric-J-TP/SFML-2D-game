@@ -7,6 +7,8 @@ void Game::play()
 	sf::RenderWindow window(sf::VideoMode({ WINDOW_WIDTH, WINDOW_HEIGHT }), "2D game");
 
 	Map map;
+	sf::Clock clock;
+	window.setFramerateLimit(FPS_LIMIT);
 	while (window.isOpen())
 	{
 		while (const std::optional event = window.pollEvent())
@@ -15,12 +17,9 @@ void Game::play()
 				window.close();
 		}
 
+		float deltaTime = clock.restart().asSeconds();
 
-
-		window.setFramerateLimit(FPS_LIMIT);
 		window.clear(sf::Color::Black);
-		
-		
 		map.draw(window);
 		window.display();
 	}

@@ -146,6 +146,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="2D attack game.cpp" />
+    <ClCompile Include="src\Animation\Animation.cpp" />
     <ClCompile Include="src\Core\Game.cpp" />
     <ClCompile Include="src\Entities\Character.cpp" />
     <ClCompile Include="src\Entities\Enemy.cpp" />
@@ -154,6 +155,7 @@
     <ClCompile Include="src\World\Map.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="include\Animation\Animation.h" />
     <ClInclude Include="include\Core\Game.h" />
     <ClInclude Include="include\Entities\Character.h" />
     <ClInclude Include="include\Entities\Enemy.h" />
