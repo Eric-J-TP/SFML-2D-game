@@ -1,27 +1,34 @@
 #include "../../include/Animation/Animation.h"
 #include <iostream>
-void Animation::load(const std::string& filePath, int frameCount, float fDuration)
+Animation::Animation()
 {
+	sprite.setScale({ spriteScale, spriteScale });
+}
+bool Animation::load(const std::string& filePath, int frameCount, float fDuration)
+{
+	//setting loaded to false
+	isLoaded = false;
 	//protection from wrong data
 	if (frameCount < 1)
 	{
 		std::cerr << "wrong frame number";
-		return;
+		return false;
 	}
 	if (fDuration <= 0.f)
 	{
 		std::cerr << "duration not bigger than 0!";
-		return;
+		return false;
 	}
 	//texture and sprite mechanics
 	if (!texture.loadFromFile(filePath))
 	{
 		std::cerr << "wrong file path";
-		return;
+		return false;
 	}
 	if (texture.getSize().x != frameCount * spriteSize.x)
 	{
 		std::cerr << "wrong frame count";
+		return false;
 	}
 
 	//sprite.setTexture(texture);
@@ -34,11 +41,12 @@ void Animation::load(const std::string& filePath, int frameCount, float fDuratio
 	currentFrame = 0;
 	elapsedTime = 0.f;
 	frameChanged = false;
-	
+	isLoaded = true;
+	return true;
 }
 void Animation::update(float deltaTime)
 {
-	if (frameCount <= 0 || frameDuration <= 0.f)
+	if (frameCount <= 0 || frameDuration <= 0.f || deltaTime < 0.f)
 		return;
 	elapsedTime += deltaTime;
 	frameChanged = false;
@@ -66,5 +74,6 @@ void Animation::setPosition(sf::Vector2f position)
 }
 void Animation::draw(sf::RenderWindow& window)
 {
-	window.draw(sprite);
+	if(isLoaded)
+		window.draw(sprite);
 }
